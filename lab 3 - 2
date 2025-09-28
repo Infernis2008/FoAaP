@@ -1,0 +1,14 @@
+#include <iostream>
+int main() {
+    int T; // ввод Т
+    // ввод секунд
+    std::cout << "Введите время в секундах: ";
+    std::cin >> T;
+    // вычисление часов минут секунд
+    int hours = T / 3600;           // часов
+    int minutes = (T % 3600) / 60;  // минут
+    int seconds = T % 60;           // секунд
+    // вывод результата 
+    std::cout << hours << " часов " << minutes << " минут " << seconds << " секунд" << std::endl;
+    return 0;
+}
