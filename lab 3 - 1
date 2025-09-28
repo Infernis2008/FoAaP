@@ -1,0 +1,29 @@
+#include <iostream>
+#include <cmath>
+
+// Функция для вычисления расстояния между двумя точками
+double distance(double x1, double y1, double x2, double y2) {
+    return std::sqrt(std::pow(x2 - x1, 2) + std::pow(y2 - y1, 2));
+}
+
+int main() {
+    double x1, y1, x2, y2, x3, y3, x4, y4;
+    
+    // Ввод координат вершин
+    std::cout << "Введите координаты вершин четырехугольника (x1 y1 x2 y2 x3 y3 x4 y4): ";
+    std::cin >> x1 >> y1 >> x2 >> y2 >> x3 >> y3 >> x4 >> y4;
+    
+    // Вычисление длин сторон
+    double a = distance(x1, y1, x2, y2);
+    double b = distance(x2, y2, x3, y3);
+    double c = distance(x3, y3, x4, y4);
+    double d = distance(x4, y4, x1, y1);
+    
+    // Вычисление периметра
+    double perimeter = a + b + c + d;
+    
+    // Вывод результата
+    std::cout << "Периметр четырехугольника: " << perimeter << std::endl;
+    
+    return 0;
+}
